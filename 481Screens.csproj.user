@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="RedeemTickets.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ScanCode.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="MainMenu.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Hamburger2 - Copy.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Hamburger2.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="QuickTicketPurchase.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="RedeemTickets.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ScanCode.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainMenu.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>
