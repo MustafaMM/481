@@ -1,0 +1,27 @@
+﻿<Window x:Class="WpfApp2.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2"
+        mc:Ignorable="d"
+        Title="Window1" Height="565" Width="365" Background="#E0FAFA">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="30*"/>
+            <ColumnDefinition Width="60*"/>
+            <ColumnDefinition Width="212*"/>
+            <ColumnDefinition Width="57*"/>
+        </Grid.ColumnDefinitions>
+        <Image Grid.Column="2" HorizontalAlignment="Left" Height="100" Margin="51.9,80,0,0" VerticalAlignment="Top" Width="100"/>
+        <DockPanel Grid.Column="2" HorizontalAlignment="Left" Height="100" LastChildFill="False" Margin="18.4,-17,0,0" VerticalAlignment="Top" Width="100"/>
+        <Button Grid.ColumnSpan="2" Content="Next" Grid.Column="2" HorizontalAlignment="Left" Height="25" Margin="188.4,490,0,0" VerticalAlignment="Top" Width="57"/>
+        <Button Grid.ColumnSpan="2" Content="Skip" Grid.Column="1" HorizontalAlignment="Left" Margin="10.4,490,0,0" VerticalAlignment="Top" Width="57" Height="25"/>
+        <Ellipse Grid.Column="2" Fill="Gray" HorizontalAlignment="Left" Height="6" Margin="52.4,509,0,0" Stroke="Black" VerticalAlignment="Top" Width="12"/>
+        <Ellipse Grid.Column="2" Fill="Blue" HorizontalAlignment="Left" Height="6" Margin="86.4,509,0,0" Stroke="Black" VerticalAlignment="Top" Width="12"/>
+        <Ellipse Grid.Column="2" Fill="Gray" HorizontalAlignment="Left" Height="6" Margin="124.4,509,0,0" Stroke="Black" VerticalAlignment="Top" Width="12"/>
+        <Image Margin="18.4,57,52.6,355.2" Source="Waet.png" Stretch="Fill" Grid.Column="2"/>
+        <TextBox Grid.Column="2" HorizontalAlignment="Center" Height="26" Margin="18.4,236,51.6,0" TextWrapping="Wrap" Text="   Personal wallet!&#xA;" VerticalAlignment="Top" Width="142" Background="#E0FAFA" BorderThickness="0" FontWeight="Bold" FontSize="14"/>
+        <TextBlock Grid.Column="2" HorizontalAlignment="Left" Margin="0.4,292,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="108" Width="235" Grid.ColumnSpan="2"><Run Text="Navigate through and access all your tickets"/><LineBreak/><Run Text="through your wallet. "/><LineBreak/><Run Text="You can also keep a pre"/><LineBreak/><Run Text="paid balance of cash in your wallet."/></TextBlock>
+    </Grid>
+</Window>
